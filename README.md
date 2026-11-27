@@ -1,10 +1,15 @@
+
+<div align="center">
+  <img src="./github-banner.png" alt="Salahuddin Sarkar - Cybersecurity & Penetration Tester" width="100%" />
+</div>
+
 # Hi, I'm Salahuddin Sarkar 👋
 
 **Cybersecurity & Web Application Security| Certified Ethical Hacker | Cyber Security Expert | Python Tools Developer | Penetration Taster | WordPress Plugin Developer**
 
 I learn cybersecurity by building practical labs, investigating security weaknesses, validating tool findings, and documenting remediation steps.
 
-My focus is on **Web Application Security, Reconnaissance, Vulnerability Assessment, WordPress Security and Python Automation**.
+My focus is on **Web Application Security, Penetration Testing, Reconnaissance, Vulnerability Assessment, WordPress Security and Python Automation**.
 
 ---
 
