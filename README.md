@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Salahuddin Sarkar 👋
 
-<!--
-**ssalahuddin072/ssalahuddin072** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity & Web Application Security| Certified Ethical Hacker | Cyber Security Expert | Python Tools Developer | Penetration Taster | WordPress Plugin Developer**
 
-Here are some ideas to get you started:
+I learn cybersecurity by building practical labs, investigating security weaknesses, validating tool findings, and documenting remediation steps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My focus is on **Web Application Security, Reconnaissance, Vulnerability Assessment, WordPress Security and Python Automation**.
+
+---
+
+### 🛡️ Cybersecurity Focus
+
+| Area | Hands-on Experience |
+|---|---|
+|WordPress Security |
+| Reconnaissance | DNS enumeration, subdomain discovery, endpoint discovery |
+| Web Security Testing | SQL Injection, XSS, directory listing assessment |
+| Security Tools | Nmap, Burp Suite, Nuclei, SQLMap, Ghauri, Dalfox |
+| Recon Tools | Subfinder, Amass, httpx, Katana, ffuf |
+| Development | Python, Bash, HTML, SQL |
+| Reporting | Evidence collection, finding verification, remediation and retesting |
+
+### 🚀 Featured Projects
+
+**[Web Reconnaissance Learning Lab](https://github.com/ssalahuddin072/web-reconnaissance-learning-lab)**
+
+**[Deep Duplicate File Finder & Manager](https://github.com/ssalahuddin072/deep-duplicate-file-finder)**
+
+
+### 📚 Currently Learning
+
+- Advanced web application security testing
+- Vulnerability assessment methodology
+- Python scripting and security automation
+- Professional vulnerability reporting
+- Secure coding and remediation techniques
+
+### 🎯 Professional Direction
+
+I'm building practical skills for entry-level cybersecurity opportunities and authorized freelance web security projects.
+
+I value clear documentation, responsible testing, continuous learning and reproducible results.
+
+### 🔗 Explore My Work
+
+**[GitHub Projects](https://github.com/ssalahuddin072?tab=repositories)**
+
+* Testing with Permission • Reporting with Evidence*
