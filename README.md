@@ -12,7 +12,7 @@ My focus is on **Web Application Security, Reconnaissance, Vulnerability Assessm
 
 | Area | Hands-on Experience |
 |---|---|
-|WordPress Security |
+| WordPress Security | Malware Removal & Updates |
 | Reconnaissance | DNS enumeration, subdomain discovery, endpoint discovery |
 | Web Security Testing | SQL Injection, XSS, directory listing assessment |
 | Security Tools | Nmap, Burp Suite, Nuclei, SQLMap, Ghauri, Dalfox |
