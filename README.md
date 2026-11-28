@@ -5,7 +5,7 @@
 
 # Hi, I'm Salahuddin Sarkar 👋
 
-**Cybersecurity & Web Application Security| Certified Ethical Hacker | Cyber Security Expert | Python Tools Developer | Penetration Taster | WordPress Plugin Developer**
+**Cybersecurity | Penetration Taster | WordPress Security Specialist| Certified Ethical Hacker | Python Tools Developer **
 
 I learn cybersecurity by building practical labs, investigating security weaknesses, validating tool findings, and documenting remediation steps.
 
@@ -32,7 +32,7 @@ My focus is on **Web Application Security, Penetration Testing, Reconnaissance, 
 **[Deep Duplicate File Finder & Manager](https://github.com/ssalahuddin072/deep-duplicate-file-finder)**
 
 
-### 📚 Currently Learning
+### 📚 Current Doings
 
 - Advanced web application security testing
 - Vulnerability assessment methodology
